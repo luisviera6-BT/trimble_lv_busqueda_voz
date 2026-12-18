@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="389" height="26" viewBox="0 0 389 26" role="img" aria-label="License MIT, Web Speech API, Static site, No build">
+  <g fill="#202931">
+    <rect width="92" height="26" rx="6"/>
+    <rect x="99" width="118" height="26" rx="6"/>
+    <rect x="224" width="84" height="26" rx="6"/>
+    <rect x="315" width="74" height="26" rx="6"/>
+  </g>
+  <g font-family="Arial,sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#78efca">
+    <text x="46" y="17">License MIT</text>
+    <text x="158" y="17">Web Speech API</text>
+    <text x="266" y="17">Static site</text>
+    <text x="352" y="17">No build</text>
+  </g>
+</svg>
